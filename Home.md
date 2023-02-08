@@ -1,11 +1,11 @@
 # TDD
-## Lift Controller
+Lift Controller : https://github.com/ntdc/tech_dojos/wiki/Lift-controller
 
 # Refactoring
 
 # Pattern
-## Mission to mars
+Mission to mars
 
-## Tire pressure monitoring
+Tire pressure monitoring
 
 
