@@ -4,14 +4,19 @@
 
 Ce kata permet d'aborder l'approche TDD avec un sujet ludique : programmer l'algo d'un ascenseur avec une représentation graphique en SWING.
 
-### Le programme :
+### Le programme
 
-* affiche une représentation d'un ascenseur, des boutons d'appels (intérieurs et extérieurs)
-* les commandes de boutons ne provoquent rien pour l'instant
+* comporte un LiftController qui ne fait rien
+* une UI en Swing branchée aux différentes fonctions du LiftController
 
-### L'exercice est :
+### L'exercice
 
-* de faire bouger cet ascenseur avec une approche petits pas en TDD
+* faire évoluer le LiftController pour rendre l'ascenseur fonctionnel
+
+### Conseils pour l'animateur
+* seules les classes LiftController et LiftTest sont importantes
+* montrer régulièrement le rendu de l'algo via l'UI
+
 
 ### Solution
 
